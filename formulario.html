@@ -4,7 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario de Registro</title>
+    <title>Formulario de Registro
+
+
+    </title>
+    </textarea>
+            <label>limpiar por completo:</label>
+<input type="password" name="limpiar por completo" placeholder="limpiar" required>
 
     <style>
         * {
@@ -68,7 +74,7 @@
             display: block;
             margin-bottom: 8px;
             font-weight: bold;
-            color: #12345a;
+            color: #110f10;
         }
 
         input, select, textarea {
@@ -85,11 +91,11 @@
             border-color: #087da5;
         }
 
-        button {
+        .boton1 {
             width: 100%;
             padding: 15px;
-            background: #12345a;
-            color: white;
+            background: #28125a;
+            color: rgb(129, 14, 14);
             border: none;
             border-radius: 30px;
             font-size: 16px;
@@ -97,12 +103,26 @@
             cursor: pointer;
         }
 
+        
+        .boton2 {
+            width: 100%;
+            padding: 15px;
+            background: #5a1212;
+            color: rgb(129, 14, 14);
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+
         button:hover {
             background: #087da5;
         }
 
         footer {
-            background: #12345a;
+            background: #5a124a;
             color: white;
             text-align: center;
             padding: 22px;
@@ -169,7 +189,8 @@
             <label>🔒 Contraseña:</label>
 <input type="password" name="contrasena" placeholder="Escribe tu contraseña" required>
 
-            <button type="submit">REGISTRAR DATOS</button>
+            <button type="submit" class="boton1">REGISTRAR DATOS</button>
+            <button type="submit" class="boton2">LIMPIAR Todos</button>
 
         </form>
 
